@@ -1,10 +1,10 @@
 ### Hi there 👋
-- 🔭 I’m currently working in the Clouds - Amazon Web Services, Salesforce, OpenAI
-- 🌱 I’m currently learning Python, Langchain, OpenAI & Serverless patterns across multiple public Clouds
-- 👯 I’m looking to collaborate on cool cloudy & AI things
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about Salesforce, AWS, OpenAI, AI/ML
-- 📫 How to reach me: Not on LinkedIn
+- 🔭 I'm currently working on AI-driven platforms in regulated industries – public sector, healthcare (TEFCA/FHIR) and legal tech – as a Salesforce & MuleSoft architect and fractional CTO
+- 🌱 I'm currently learning agentic AI patterns, MCP, and serverless event-driven architecture on AWS (CDK, Bedrock, Lambda)
+- 👯 I'm looking to collaborate on cloud and AI projects where compliance and data security actually matter
+- 💬 Ask me about Salesforce architecture, MuleSoft and Workato integrations, AWS, AI engineering, healthcare interoperability
+- ✍️ I write about AI and the future of work at agentgill.substack.com
+- 📫 How to reach me: [X](https://x.com/agentgill) or [LinkedIn](https://www.linkedin.com/in/mikegill74)
 - 😄 Pronouns: he/him/his
 - ⚡ Fun fact: I don't really like technology LOL
 
